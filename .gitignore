@@ -1,0 +1,17 @@
+# Maven build output (includes generated classes and stale static assets)
+target/
+*.class
+
+# Local environment secrets
+.env
+.env.*
+!.env.example
+
+# IDE and editor configuration
+.idea/
+*.iml
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
